@@ -1,0 +1,335 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   COLORES PRINCIPALES
+========================= */
+:root {
+    --rosa-principal: #e91e63;
+    --rosa-claro: #f8bbd0;
+    --rosa-suave: #fde4ec;
+    --gris-texto: #444;
+    --blanco: #ffffff;
+    --font-sans: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   CUERPO
+========================= */
+body {
+    background-color: var(--rosa-suave);
+    color: var(--gris-texto);
+    line-height: 1.6;
+    font-family: var(--font-sans);
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background: linear-gradient(135deg, var(--rosa-principal), #ff5f8a);
+    color: var(--blanco);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-shadow: 0 1px 0 rgba(0,0,0,0.02);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   NOMBRE DE TIENDA Y REDES
+========================= */
+.brand-social {
+    margin-top: 0.6rem;
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.store-name {
+    font-weight: 700;
+    color: var(--blanco);
+    background: rgba(255,255,255,0.08);
+    padding: 0.35rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.95rem;
+}
+.social-buttons { display: inline-flex; gap: 0.5rem; }
+.social-buttons .btn {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    text-decoration: none;
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+.social-buttons .btn svg { width: 18px; height: 18px; display: block; }
+.social-buttons .btn:focus { outline: 3px solid rgba(255,127,169,0.18); }
+.social-buttons .instagram { background: linear-gradient(45deg,#ffafbd,#ff6fb1); }
+.social-buttons .whatsapp { background: #25D366; }
+.social-buttons .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(60,20,40,0.12); }
+
+@media (max-width: 768px) {
+    .brand-social { flex-direction: column; gap: 0.5rem; }
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 1rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: var(--rosa-principal);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* =========================
+   SOBRE NOSOTROS
+========================= */
+#about p {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* Galería */
+.gallery h3,
+.video h3 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--rosa-principal);
+}
+
+/* Botones y formularios refinados */
+button, .btn, input[type="submit"] {
+    background-color: var(--rosa-principal);
+    color: var(--blanco);
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 6px 18px rgba(233,30,99,0.12);
+    transition: transform .14s ease, box-shadow .14s ease, background-color .12s ease;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover, .btn:hover, input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(233,30,99,0.16);
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(233,30,99,0.08);
+    border-color: rgba(233,30,99,0.6);
+}
+
+/* Tabla más amigable */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+thead {
+    background: linear-gradient(90deg, #ff9ecb, #ff6fb1);
+    color: var(--blanco);
+}
+
+tbody tr:hover {
+    background-color: #fff0f6;
+}
+
+/* Pequeños ajustes de espacio */
+section { padding: 2.2rem; }
+@media (max-width: 768px) { section { padding: 1.2rem; } }
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+}
+
+figure {
+    background-color: var(--rosa-claro);
+    padding: 0.8rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Video */
+.video-wrap video {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   LISTAS
+========================= */
+ul, ol {
+    margin-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* =========================
+   TABLA
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+thead {
+    background-color: var(--rosa-principal);
+    color: var(--blanco);
+}
+
+th, td {
+    padding: 0.8rem;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--rosa-claro);
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+label {
+    font-weight: 600;
+}
+
+input {
+    padding: 0.6rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: var(--rosa-principal);
+    color: var(--blanco);
+    padding: 0.8rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #c2185b;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: #2e2e2e;
+    color: var(--blanco);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer a {
+    color: var(--rosa-claro);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    section {
+        padding: 1.5rem 1rem;
+    }
+}
